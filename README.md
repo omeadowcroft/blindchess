@@ -2,7 +2,6 @@
 
 A terminal trainer for playing chess.com without looking at the board. You type your moves, it clicks them for you, and it tells you what your opponent played.
 
-The idea is to practice visualisation. If you have to picture the board in your head rather than staring at it, you get better at calculating.
 
 ## how it works
 
@@ -21,7 +20,7 @@ That's it for dependencies.
 
 ## running it
 
-The non-obvious part: you have to launch your browser with a debug port open. Chess.com needs to already be open in that browser window with a game going.
+You have to launch your browser with a debug port open. Chess.com needs to already be open in that browser window with a game going.
 
 **Brave:**
 ```
